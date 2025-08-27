@@ -5,6 +5,13 @@
 ## AA and AAA Battery Pack Holders
 Holders to make easy mounting of AA and AAA battery packs to your design.
 
+## Directories
+
+-[Documents](doc/)  
+- **AA and AAA drawings and measurements**
+
+-[Images](img/)
+
 
 ## Purchasing
 [Visit my Tindie Store](https://www.tindie.com/stores/johnnyelectronic/)
