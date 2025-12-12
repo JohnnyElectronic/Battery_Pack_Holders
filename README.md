@@ -2,13 +2,13 @@
 <img src="img/battery_holders.jpg" width="70%">
 
 
-## AA and AAA Battery Pack Holders
-Holders to make easy mounting of AA and AAA battery packs to your design.
+## 9 volt, AA and AAA Battery Pack Holders
+Holders to make easy mounting of battery packs to your design.
 
 ## Directories
 
 -[Documents](doc/)  
-- **AA and AAA drawings and measurements**
+- **Drawings and measurements**
 
 -[Images](img/)
 
